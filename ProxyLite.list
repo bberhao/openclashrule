@@ -1,3 +1,5 @@
+# ProxyLite.list 清理版 2026-12-31: 去重 + 补主流国外 DoH
+
 # 代理补充列表
 
 # 域名后缀匹配
@@ -16,11 +18,9 @@ DOMAIN-SUFFIX,1dot1dot1dot1.cloudflare-dns.com
 DOMAIN-SUFFIX,dot.sb
 DOMAIN-SUFFIX,dns.umbrella.com
 DOMAIN-SUFFIX,dns.quad9.net
-DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,doh.dns.sb
 DOMAIN-SUFFIX,doh.opendns.com
-DOMAIN-SUFFIX,dns.quad9.net
 DOMAIN-SUFFIX,hk-hkg.doh.sb
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
@@ -29,3 +29,15 @@ IP-CIDR,1.0.0.1/32,no-resolve
 IP-CIDR,185.222.222.222/32,no-resolve
 IP-CIDR,208.67.222.222/32,no-resolve
 IP-CIDR,208.67.220.220/32,no-resolve
+
+# 新增 DoH
+DOMAIN-SUFFIX,one.one.one.one
+DOMAIN-SUFFIX,dns.nextdns.io
+DOMAIN-SUFFIX,dns.adguard-dns.com
+DOMAIN-SUFFIX,dns.mullvad.net
+DOMAIN-SUFFIX,doh.cloudflare-dns.com
+DOMAIN-SUFFIX,dns.controld.com
+IP-CIDR,9.9.9.9/32,no-resolve
+IP-CIDR,149.112.112.112/32,no-resolve
+IP-CIDR,94.140.14.14/32,no-resolve
+IP-CIDR,94.140.15.15/32,no-resolve
